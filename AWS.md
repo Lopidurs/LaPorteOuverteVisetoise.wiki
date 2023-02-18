@@ -1,7 +1,8 @@
 # S3
+## Configuration
 1. Aller sur la page AWS console
 ![image](https://user-images.githubusercontent.com/62069633/219879253-9ef3e84b-d2e4-47e4-8679-47fbca72a5fc.png)
-2. Taper S3 dans la barre de recherche et accéder à la page coresspondant
+2. Taper S3 dans la barre de recherche et accéder à la page correspondant
 ![image](https://user-images.githubusercontent.com/62069633/219879299-eaf0f585-2098-4de3-b032-06617f2e3433.png)
 3. Créer un nouveau compartiment
 ![image](https://user-images.githubusercontent.com/62069633/219879320-49d9518d-ba23-486b-8805-6e66e3515148.png)
@@ -37,3 +38,15 @@
 }
 ```
 ![image](https://user-images.githubusercontent.com/62069633/219880574-f7b1ed64-cc94-4fa0-a748-de4dcf113398.png)
+## Mise en place du CI/CD
+1. Aller sur la page AWS console
+![image](https://user-images.githubusercontent.com/62069633/219879253-9ef3e84b-d2e4-47e4-8679-47fbca72a5fc.png)
+2. Taper IAM dans la barre de recherche et accéder à la page correspondant
+![image](https://user-images.githubusercontent.com/62069633/219883413-32663f32-8479-4d2e-ba76-7075a3c07418.png)
+3. Dans "utilisateurs" cliquer sur "ajouter des utilisateurs"
+![image](https://user-images.githubusercontent.com/62069633/219883450-0b6dcf20-9147-4166-9949-a4089350b7b8.png)
+4. Entrer un nom et cliquer sur suivant
+![image](https://user-images.githubusercontent.com/62069633/219883602-9d446868-e692-4501-b94a-8cb14860a4e9.png)
+5. Dans "attacher directement des politiques" rechercher "S3" et cocher "AmazonS3FullAccess" avant de faire suivant.
+![image](https://user-images.githubusercontent.com/62069633/219883671-945674d4-6b51-4848-ae03-70165acc84b5.png)
+6. Faite ensuite "Créer un utilisateur"
