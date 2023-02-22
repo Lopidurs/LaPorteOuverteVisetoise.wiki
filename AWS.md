@@ -38,6 +38,9 @@
 }
 ```
 ![image](https://user-images.githubusercontent.com/62069633/219880574-f7b1ed64-cc94-4fa0-a748-de4dcf113398.png)
+11. Dans "Modifier la liste de contrôle d'accès (ACL)" cochez la case lecture pour tout le monde.
+![image](https://user-images.githubusercontent.com/62069633/220601395-00051f32-4fad-4418-b6b1-c9e18b78077f.png)
+
 ## Mise en place du CI/CD
 1. Aller sur la page AWS console
 ![image](https://user-images.githubusercontent.com/62069633/219879253-9ef3e84b-d2e4-47e4-8679-47fbca72a5fc.png)
